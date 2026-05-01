@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: test
+    schema: dbo
+    database: test
+    tables:
+      - name: call
+
+  - name: test1
+    schema: dbo
+    database: test
+    tables:
+      - name: CDCtest
+
+
+  - name: sql_server
+    database: Test
+    schema: dbo
+    tables:
+      - name: CDCtest    
