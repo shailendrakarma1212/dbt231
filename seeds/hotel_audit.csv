@@ -1,0 +1,3 @@
+invocation_id,table_name,run_time,status
+seed_001,hotel_booking,2024-01-10 12:00:00,SUCCESS
+seed_002,room_availability,2024-01-10 12:05:00,FAILED

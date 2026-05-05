@@ -18,4 +18,14 @@ sources:
     database: Test
     schema: dbo
     tables:
-      - name: CDCtest    
+      - name: CDCtest   
+
+
+
+version: 2
+
+seeds:
+  - name: audit_log
+    columns:
+      - name: invocation_id
+        data_type: varchar(100)       
